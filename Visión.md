@@ -125,6 +125,20 @@ A continuación se muestra una descripción más detallada de los stakeholders, 
 | **Responsabilidades** | - Brindar la información necesaria para  determinar el proceso de ventas de la empresa,  si este no esta definido. <br>- Reunirse con el grupo de trabajo del proyecto  para informarse sobre los posibles cambios del  proceso de ventas de la empresa. |
 | **Criterios de éxito** | - El modulo de ventas de la herramienta  funciona correctamente. <br>- El modulo de ventas fue adaptado correctamente al proceso de ventas de la  empresa. |
 | **Implicación** | Relacionado con el gerente de la empresa, el cliente de  la empresa. |
-| Entregables | - Modulo de ventas adaptado a la empresa.
+| **Entregables** | - Modulo de ventas adaptado a la empresa.
 | **Comentarios o problemas** | Es importante tener reuniones al inicio del proyecto  para definir de manera correcta las funcionalidades del  modulo de ventas de la herramienta. |
+
+**3.5.3. Encargado de servicio al cliente**
+|Descripción|Usuario|
+|--|--|
+|**Tipo**|**Usuario**|
+|**Responsabilidades**|- Brindar la información necesaria sobre las  acciones que la empresa ejecuta para manejar las relaciones con sus clientes.<br>- Reunirse con el grupo de trabajo para  informarse sobre los cambios en las acciones  de manejo de relaciones del servicio al cliente.
+|**Criterios de éxito**|- El modulo de servicio al cliente de la  herramienta funciona correctamente.<br>- El modulo de servicio al cliente fue adaptado  correctamente a las acciones que la empresa  realiza para el manejo de relaciones con los  clientes.
+|**Implicación**|Relacionado con el gerente de la empresa, el cliente de  la empresa.
+|**Entregables**|- Modulo de servicio al cliente correctamente  adaptado a la empresa.
+|**Comentarios o problemas**|Es importante tener reuniones al inicio del proyecto  para definir de manera correcta las funcionalidades del  modulo de servicio al cliente de la herramienta.
+
+
+
+
 
