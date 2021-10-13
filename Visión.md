@@ -102,7 +102,29 @@ _Aplicaciones (Opcional)_:
 - Microsoft Office Suite (Word y Excel)
 
 
+**3.5. Perfiles de Stakeholders**
 
+A continuación se muestra una descripción más detallada de los stakeholders, resumidos en la  sección Resumen de los Stakeholders. 
 
+**3.5.1 Gerente de la empresa**
 
+| Descripción | Usuario | 
+| -- | -- |
+| **Tipo** | Experto de negocio. Necesita conocimiento  básico de herramientas Web. |
+| **Responsabilidades** | - Aprobar las funcionalidades finales del  producto. <br>- Solicitar las funcionalidades del  producto para que este sea adaptado a  su empresa. |
+| **Criterios de éxito** | - La herramienta no causa un mayor  impacto en el funcionamiento diario del  negocio. <br>- La herramienta tiene todas las  características especificadas al  comienzo del proyecto. |
+| **Implicación** | Esta relacionado con todos los stakeholders. |
+| **Entregables** | Código fuente, documentos de diseño del  sistema, manuales de usuario e instalación del  sistema. |
+| **Comentarios o problemas** | El gerente debe ser el único con permisos  totales dentro de la herramienta, por esta razón  debe ser una persona con conocimientos de  herramientas Web. De no tenerlo, seleccionar otra persona, en la cabeza de la organización para ejercer este rol en el sistema. |
+
+**3.5.2. Encargado de ventas** 
+
+| Descripción | Usuario |
+| -- | -- |
+| **Tipo** | Experto de negocio. Necesita conocimiento básico de  herramientas Web. |
+| **Responsabilidades** | - Brindar la información necesaria para  determinar el proceso de ventas de la empresa,  si este no esta definido. <br>- Reunirse con el grupo de trabajo del proyecto  para informarse sobre los posibles cambios del  proceso de ventas de la empresa. |
+| **Criterios de éxito** | - El modulo de ventas de la herramienta  funciona correctamente. <br>- El modulo de ventas fue adaptado correctamente al proceso de ventas de la  empresa. |
+| **Implicación** | Relacionado con el gerente de la empresa, el cliente de  la empresa. |
+| Entregables | - Modulo de ventas adaptado a la empresa.
+| **Comentarios o problemas** | Es importante tener reuniones al inicio del proyecto  para definir de manera correcta las funcionalidades del  modulo de ventas de la herramienta. |
 
