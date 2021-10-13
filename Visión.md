@@ -38,3 +38,32 @@ El equipo para el proyecto será conformado por las siguientes personas:
 |--|--|
 |Manuel F. Delgado |Ejecutor del proyecto
 |Jhon E. Zapata C. |Ejecutor del proyecto
+
+**2.3. Declaración del Producto**
+
+Esta sección muestra la intención del producto a realizar, con preguntas de para, quién, cómo y qué. 
+
+|Pregunta                  | Respuesta |
+|--|--|
+|**Para**                  | Mipymes del sector de prestación de servicios tecnológicos en Colombia |
+|**¿Quién?**               | Departamento de marketing, servicio al cliente,  y ventas de la empresa |
+|**Customer Resource CRM** | Solución CRM de bajo costo alojada en la nube,  adaptada a Mipymes Colombianas del sector de  prestación de servicios tecnológicos |
+|**¿Qué?**                 | Permite administrar las relaciones con los  clientes: Crearlas, mantenerlas y recuperarlas.  Esto por medio de una interfaz gráfica accesible  desde un navegador |
+
+A partir de las respuestas a estas preguntas, se planea la estrategia para aprovechar la oportunidad de  negocio y solucionar la problemática presentada en la sección anterior. 
+
+**3. Descripción de Stakeholders y Usuarios**
+ 
+A continuación se describe el mercado hacia el cual va dirigido el producto, además de los  stakeholders, sus intereses y responsabilidades, el entorno necesario para que los usuarios puedan  usar el producto adecuadamente y que tipo de usuarios pueden utilizar el sistema. 
+
+**3.1. Demografía del mercado**
+
+Según La Republica, “Mipymes representan 96% del tejido empresarial y aportan 40% al PIB” y según el Ministerio del Trabajo “MiPymes representan más de 90% del sector productivo nacional y generan el 80% del empleo en Colombia”. Estas cifras indican que los diferentes  modelos o soluciones tecnológicas no deberían desarrollarse sin tener en cuenta a las Mipymes. Siendo CRM la tecnología de información que aumenta la capacidad de una empresa u organización  para aumentar la cantidad de sus clientes, es necesario dotar a las pymes con una herramienta CRM  para que estas mismas extiendan su mercado. 
+
+
+
+
+
+
+
+
