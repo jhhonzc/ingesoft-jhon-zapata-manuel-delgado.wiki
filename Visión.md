@@ -72,9 +72,34 @@ Los siguientes son los stakeholders que tomados en cuenta para el proyecto dentr
 |**Cliente de la empresa**|Cliente de la empresa dispuesto a colaborar con el proceso de implementación de la herramienta CRM en la organización.|- Brindar información al grupo de trabajo sobre su opinión, quejas y sugerencias sobre las acciones ejecutadas por la empresa en la relación que mantiene con este cliente.<br>- Retroalimentar a la empresa con su opinión sobre las nuevas acciones ejecutadas por la organización para mantener la relación con él
 |**Proveedor Digital Ocean**|Proveedor de nube seleccionado|Cumplir con las condiciones del SLA definidas al momento de pagar por el servicio.
 
+**3.3. Resumen de los Usuarios**
 
+Los siguientes son los usuarios posibles dentro del sistema
 
+|Nombre | Descripción |
+| -- | -- |
+|**Gerente comercial** | Aceptar propuesta de sus empleados y define a que vendedor se le asigna una nueva oportunidad. |
+|**Líder de ventas** | Realiza actividades de marketing, califica las oportunidades, busca oportunidades, interesados y licitaciones |
+|**Líder de servicio al cliente** | Es aquél encargado de recibir las peticiones, opiniones, sugerencias y quejas de los productos que la compañía ofrece, a través del sistema Customer Resource CRM. |
+|**Líder de marketing** | Es aquél que segmenta las oportunidades, diseña las campañas, busca y califica nuevas oportunidades. |
 
+Gracias a la personalización de la herramienta que ofrece Customer Resource CRM, es posible la creación de  nuevos perfiles o roles dentro del sistema. En este caso, para Mipymes colombianas del sector de  prestación de servicios tecnológicos, fueron los roles que mejor se acoplan al proceso de ventas, marketing y  servicio al cliente de estas empresas. 
+
+**3.4. Entorno de Usuarios**
+
+A continuación se menciona el entorno apropiado para que los usuarios manejen adecuadamente el  sistema. Gracias a la tecnología nube, seleccionada dentro del proyecto, la infraestructura necesaria  para el producto es mínima, solo se necesita un navegador y si se requiere, según la adaptación que  se realice a la Mipyme, algunas aplicaciones extras opcionales: 
+
+_Browser_: 
+
+Se requiere tener instalado uno de los siguientes browsers: 
+- Google Chrome
+- Firefox
+- Edge 
+- Safari
+
+_Aplicaciones (Opcional)_:
+
+- Microsoft Office Suite (Word y Excel)
 
 
 
