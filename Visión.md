@@ -60,6 +60,20 @@ A continuación se describe el mercado hacia el cual va dirigido el producto, ad
 
 Según La Republica, “Mipymes representan 96% del tejido empresarial y aportan 40% al PIB” y según el Ministerio del Trabajo “MiPymes representan más de 90% del sector productivo nacional y generan el 80% del empleo en Colombia”. Estas cifras indican que los diferentes  modelos o soluciones tecnológicas no deberían desarrollarse sin tener en cuenta a las Mipymes. Siendo CRM la tecnología de información que aumenta la capacidad de una empresa u organización  para aumentar la cantidad de sus clientes, es necesario dotar a las pymes con una herramienta CRM  para que estas mismas extiendan su mercado. 
 
+**3.2. Resumen de los Stakeholders**
+
+Los siguientes son los stakeholders que tomados en cuenta para el proyecto dentro de una Mipyme  Colombiana. Una descripción detallada de cada stakeholder se encuentra en la sección Perfiles de  Stakeholders.
+
+|Nombre |Descripción |Responsables|
+|--|--|--|
+|**Gerente de la empresa**|Persona encargada de la empresa, es importante ya que todas las decisiones deben ser tomadas por la cabeza de la empresa |- Aprobar las funcionalidades finales del producto.<br>- Solicitar las funcionalidades del producto para que este sea adaptado a su empresa.
+|**Encargado de ventas**|Persona dentro de la empresa con conocimiento del proceso de ventas que existe dentro de la organización| - Brindar la información necesaria para determinar el proceso de ventas de la empresa, si este no está definido.<br>- Reunirse con el grupo de trabajo del proyecto para informarse sobrelos posibles cambios del proceso de ventas de la empresa.
+|**Encargado de Servicio al cliente**| Persona dentro de la empresa con conocimiento de las acciones que la organización ejecuta para manejar las relaciones con los clientes.|- Brindar la información necesaria sobre las acciones que la empresa ejecuta para manejar las relaciones con sus clientes.<br>- Reunirse con el grupo de trabajo para informarse sobre los cambios en las acciones de manejo de relaciones del servicio al cliente.
+|**Cliente de la empresa**|Cliente de la empresa dispuesto a colaborar con el proceso de implementación de la herramienta CRM en la organización.|- Brindar información al grupo de trabajo sobre su opinión, quejas y sugerencias sobre las acciones ejecutadas por la empresa en la relación que mantiene con este cliente.<br>- Retroalimentar a la empresa con su opinión sobre las nuevas acciones ejecutadas por la organización para mantener la relación con él
+|**Proveedor Digital Ocean**|Proveedor de nube seleccionado|Cumplir con las condiciones del SLA definidas al momento de pagar por el servicio.
+
+
+
 
 
 
